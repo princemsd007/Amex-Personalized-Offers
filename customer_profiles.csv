@@ -1,0 +1,101 @@
+customer_id,tier,location,join_date,spending_profile,recent_travel
+CM0001,Centurion,London,2025-04-28,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0002,Platinum,New York,2025-05-16,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Chicago-2025-06-20
+CM0003,Gold,Tokyo,2025-06-17,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0004,Centurion,Paris,2024-01-08,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Tokyo-2025-06-27
+CM0005,Gold,London,2024-03-27,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0006,Gold,Los Angeles,2024-09-09,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0007,Gold,Chicago,2024-11-06,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0008,Gold,London,2024-03-28,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0009,Centurion,London,2024-05-10,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0010,Platinum,New York,2025-02-12,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0011,Platinum,Sydney,2024-07-28,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0012,Centurion,Miami,2024-02-08,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0013,Centurion,London,2024-08-13,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Paris-2025-06-27
+CM0014,Centurion,Los Angeles,2025-05-30,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0015,Gold,Miami,2024-11-08,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0016,Gold,New York,2025-05-07,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0017,Centurion,Miami,2024-06-23,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0018,Platinum,San Francisco,2025-04-04,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0019,Platinum,Paris,2024-08-24,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0020,Centurion,San Francisco,2024-12-16,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0021,Platinum,Sydney,2024-06-17,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0022,Platinum,Tokyo,2024-10-10,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0023,Centurion,Miami,2024-08-16,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0024,Centurion,New York,2025-02-17,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0025,Gold,London,2024-04-19,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0026,Centurion,London,2024-08-09,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",New York-2025-07-14
+CM0027,Gold,Chicago,2024-01-22,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0028,Gold,London,2025-06-19,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0029,Centurion,Chicago,2025-05-06,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0030,Platinum,London,2024-04-18,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0031,Gold,Sydney,2024-10-18,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0032,Platinum,Tokyo,2024-07-05,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0033,Platinum,Miami,2024-06-13,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0034,Gold,Miami,2024-02-16,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0035,Gold,Sydney,2025-06-15,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0036,Platinum,Chicago,2024-12-03,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0037,Centurion,San Francisco,2025-05-12,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Tokyo-2025-06-23
+CM0038,Gold,San Francisco,2025-06-25,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0039,Gold,Miami,2024-10-13,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0040,Centurion,London,2024-12-02,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0041,Centurion,Paris,2025-03-10,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0042,Gold,London,2025-05-01,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0043,Centurion,Tokyo,2024-12-24,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0044,Centurion,Tokyo,2024-02-06,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Miami-2025-07-01
+CM0045,Platinum,San Francisco,2024-11-04,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Sydney-2025-07-12
+CM0046,Gold,Paris,2025-05-30,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0047,Gold,San Francisco,2025-02-04,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0048,Platinum,London,2025-01-29,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0049,Platinum,London,2024-01-20,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0050,Platinum,Chicago,2024-02-17,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0051,Gold,Tokyo,2024-02-09,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0052,Platinum,London,2024-08-22,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",London-2025-06-19
+CM0053,Gold,Sydney,2024-01-07,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0054,Centurion,Paris,2024-10-01,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0055,Centurion,Chicago,2024-03-22,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0056,Gold,Los Angeles,2024-11-05,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0057,Platinum,London,2025-04-06,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0058,Platinum,Tokyo,2025-03-23,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Tokyo-2025-07-13
+CM0059,Platinum,London,2024-11-29,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Chicago-2025-06-22
+CM0060,Gold,San Francisco,2024-08-23,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0061,Centurion,Los Angeles,2025-03-21,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0062,Platinum,Tokyo,2024-10-19,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0063,Gold,Chicago,2025-06-14,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0064,Platinum,Tokyo,2025-01-16,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0065,Gold,Tokyo,2025-02-28,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0066,Gold,Chicago,2024-06-10,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0067,Platinum,New York,2024-08-13,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Miami-2025-06-19
+CM0068,Centurion,Paris,2024-06-08,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",San Francisco-2025-07-09
+CM0069,Centurion,Chicago,2025-02-28,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0070,Gold,Paris,2025-04-26,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0071,Platinum,Tokyo,2024-06-11,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Los Angeles-2025-06-15
+CM0072,Centurion,New York,2025-01-09,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0073,Platinum,San Francisco,2025-06-01,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0074,Platinum,New York,2024-09-03,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",Miami-2025-06-21
+CM0075,Centurion,Tokyo,2025-04-19,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",New York-2025-06-27
+CM0076,Centurion,London,2025-03-27,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Miami-2025-07-02
+CM0077,Centurion,Paris,2024-11-27,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0078,Gold,Tokyo,2024-02-24,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0079,Platinum,Paris,2025-04-10,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0080,Platinum,Tokyo,2025-01-27,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0081,Centurion,San Francisco,2024-03-03,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0082,Platinum,Chicago,2024-09-20,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0083,Centurion,Chicago,2024-05-11,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0084,Platinum,Paris,2025-04-01,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0085,Centurion,London,2025-04-20,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0086,Gold,Miami,2025-05-11,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0087,Gold,Miami,2024-08-21,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0088,Platinum,Miami,2024-04-26,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0089,Platinum,Miami,2024-09-27,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0090,Centurion,Miami,2024-10-30,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",
+CM0091,Platinum,Tokyo,2024-12-18,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0092,Platinum,Los Angeles,2024-06-20,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0093,Gold,Paris,2024-04-12,"{""dining"": 0.3, ""travel"": 0.1, ""retail"": 0.4, ""groceries"": 0.2, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0094,Platinum,Tokyo,2024-02-05,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0095,Centurion,San Francisco,2024-11-01,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Paris-2025-06-27
+CM0096,Centurion,Paris,2024-08-25,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",Chicago-2025-06-26
+CM0097,Platinum,London,2024-10-28,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0098,Platinum,Tokyo,2024-03-20,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0099,Platinum,Paris,2024-07-02,"{""dining"": 0.2, ""travel"": 0.4, ""retail"": 0.2, ""groceries"": 0.1, ""entertainment"": 0.05, ""online_services"": 0.05}",
+CM0100,Centurion,Miami,2025-07-01,"{""dining"": 0.25, ""travel"": 0.35, ""retail"": 0.2, ""groceries"": 0.05, ""entertainment"": 0.1, ""online_services"": 0.05}",New York-2025-06-19
